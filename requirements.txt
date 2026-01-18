@@ -1,0 +1,15 @@
+# Document Translator Application Requirements
+
+# PDF processing
+pymupdf>=1.24.0
+
+# Image processing
+Pillow>=10.0.0
+
+# PDF generation from HTML
+weasyprint>=60.0
+
+# Optional: for better font support with weasyprint
+# Note: weasyprint requires system libraries (pango, cairo)
+# On macOS: brew install pango
+# On Ubuntu: apt-get install libpango-1.0-0 libpangocairo-1.0-0
